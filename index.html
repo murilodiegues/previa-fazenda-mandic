@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prévia em teste: Fazenda São Leopoldo Mandic</title>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="description" content="Nelore FSLM em Descalvado, SP. Cria, recria e engorda. Conheça a fazenda e fale com a equipe sobre os animais à venda.">
+<meta name="theme-color" content="#091530">
+<link rel="icon" type="image/svg+xml" href="assets/brasao-fslm.svg">
+<style>
+@font-face{font-family:Bitter;font-weight:700;font-style:italic;font-display:swap;src:url(assets/bitter-latin-700-italic.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:400;font-display:swap;src:url(assets/montserrat-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:500;font-display:swap;src:url(assets/montserrat-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:600;font-display:swap;src:url(assets/montserrat-latin-600-normal.woff2) format("woff2")}
+:root{--navy:#091530;--navy2:#13234a;--gold:#C9A052;--bg:#F3F4F6;--ink:#091530;--mut:#465067;--line:#d5d9e2;--fl:#858da0;--dl:rgba(255,255,255,.17);--dm:#b4bccf;--g:clamp(16px,2.7vw,40px);--sp:clamp(64px,7vw,104px);--e:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:light;font:400 1rem/1.55 Montserrat,"Gotham",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,.big{font-family:Bitter,Georgia,serif;font-style:italic;font-weight:700;line-height:1.05;letter-spacing:-.012em;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4.4vw,3.6rem)}
+p{margin:0;text-wrap:pretty}
+img,video{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;z-index:99;background:#fff;padding:12px 16px}.skip:focus{left:12px;top:12px}
+.w{padding-inline:var(--g);max-width:1440px;margin-inline:auto}
+.dark .w,.venda .w{padding-inline:calc(var(--g) - 6px)}
+.sec{padding-block:var(--sp)}.sb{padding-bottom:var(--sp)}
+.mut{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border:1px solid transparent;border-radius:5px;font:500 1rem/1.2 Montserrat,Arial,sans-serif;text-align:center;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.b1{background:var(--navy);color:#fff}.b1:hover{background:var(--navy2)}
+.b2{background:#fff;color:var(--navy)}.b2:hover{background:#e6e9f0}
+.b3{border-color:rgba(255,255,255,.45);color:#fff;background:rgba(9,21,48,.3)}.b3:hover{background:rgba(255,255,255,.16)}
+.b4{border-color:var(--fl);background:transparent}.b4:hover{border-color:var(--navy)}
+.ar{width:13px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.m{border-radius:14px;overflow:hidden;background:#cfd5e0;position:relative}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+[hidden]{display:none!important}
+
+/* menu preso ao topo: recolhe ao descer, volta ao subir */
+header{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:center;pointer-events:none}
+.nav{pointer-events:auto;position:relative;display:flex;align-items:center;background:var(--bg);border-radius:0 0 14px 14px;padding:9px 12px 9px 18px;transition:box-shadow .4s}
+.logo{display:flex;align-items:center;text-decoration:none;font-weight:600;font-size:.94rem;line-height:1.15;min-height:44px}
+.logo img{width:38px;height:42px;object-fit:contain;flex:none}
+.k{display:grid;grid-template-columns:minmax(0,1fr);transition:grid-template-columns .6s cubic-bezier(.6,0,.15,1),opacity .4s}.k>*{overflow:hidden;white-space:nowrap}
+.logo .k>*{padding-left:11px}
+.nav nav{display:flex;margin:0 clamp(10px,1.4vw,22px)}
+.nav nav a{text-decoration:none;color:var(--mut);font-size:.94rem;padding:11px clamp(8px,.95vw,14px);white-space:nowrap}.nav nav a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;padding:10px 16px;font-size:.94rem;white-space:nowrap}
+.min .k{grid-template-columns:minmax(0,0fr);opacity:0;visibility:hidden}.min .nav{box-shadow:0 8px 30px rgba(9,21,48,.13)}
+.k{visibility:visible}
+#mt,.so{display:none}
+
+/* abertura */
+.dark{background:var(--navy);color:#fff;border-radius:16px;margin-inline:6px;position:relative;overflow:hidden;overflow:clip}
+.hero{margin-top:6px;min-height:min(600px,calc(100svh - 62px));min-height:calc(100vh - 62px);min-height:calc(100svh - 62px);display:flex;flex-direction:column;justify-content:space-between;transform-origin:50% 0}
+.hero>.bg{position:absolute;inset:0;overflow:hidden;border-radius:inherit}.hero>.bg video{object-position:50% 60%}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,21,48,.66) 0%,rgba(9,21,48,.42) 36%,rgba(9,21,48,.06) 56%,rgba(9,21,48,.5) 74%,rgba(9,21,48,.95) 100%)}
+.hero h1{position:relative;text-align:center;font-size:clamp(2.35rem,6.6vw,6.6rem);padding:clamp(104px,17vh,190px) 16px 24px;text-shadow:0 2px 30px rgba(9,21,48,.45)}
+.hl{display:block;will-change:transform}.hl>span{display:block;overflow:hidden;overflow:clip;padding:.06em 0 .16em;margin-bottom:-.16em}.hl i{display:block;font-style:inherit}
+.hb{position:relative;display:flex;align-items:flex-end;gap:28px;padding:24px clamp(16px,2.6vw,38px) clamp(18px,2.6vw,36px)}
+.hb>img{width:142px;height:138px;object-fit:contain;flex:none}
+.hb p{max-width:46ch;margin-bottom:18px;color:#eef0f6}
+.cue{margin-left:auto;display:flex;align-items:flex-end;gap:16px;text-decoration:none;text-align:right;font-size:.94rem;line-height:1.35}
+.cue i{position:relative;width:1px;height:92px;background:rgba(255,255,255,.35);overflow:hidden;flex:none}.cue i::after{content:"";position:absolute;inset:0;background:var(--gold)}
+.pp{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(9,21,48,.5);color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
+.pp svg{width:14px;height:14px;fill:#fff}
+#pp{background:none;border-color:var(--fl);color:var(--ink);margin-right:10px}#pp svg{fill:var(--ink);width:12px;height:12px}#pp2{display:none}
+
+/* a fazenda */
+.about{margin-top:6px;z-index:2;scroll-margin-top:0}
+.fp{padding-block:var(--sp);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-areas:"p f" "r f";gap:clamp(28px,4vw,64px)}
+#fala{grid-area:p;font-size:clamp(1.25rem,2.15vw,1.95rem);line-height:1.32;color:#dfe3ec;max-width:30em}#fala b{font-weight:500;color:#fff}
+.foto{grid-area:f;aspect-ratio:3/4;background:var(--navy2)}
+.rol{grid-area:r;list-style:none;margin:0;padding:0;align-self:end}
+.rol li{padding:16px 0;border-top:1px solid var(--dl)}.rol .big{display:block;font-size:clamp(2.6rem,6vw,5rem)}.rol span{color:var(--dm);display:block;margin-top:6px}
+.seg{display:none}
+.pinned .fx{height:210vh}
+.pinned .fp{position:sticky;top:0;height:100vh;padding-block:104px 34px;grid-template-rows:auto 1fr auto;grid-template-areas:"p f" "r f" "s f"}
+.pinned .foto{aspect-ratio:auto;height:100%}
+.pinned .rol{position:relative;height:clamp(170px,19vw,290px);width:100%;overflow:hidden;overflow:clip}
+.pinned .rol li{position:absolute;inset:0;border:0;padding:0;display:flex;flex-direction:column;justify-content:flex-end;will-change:transform}
+.pinned .rol .big{font-size:clamp(5.5rem,11.6vw,11rem);letter-spacing:-.035em;white-space:nowrap}.pinned .rol span{font-size:clamp(1.1rem,1.5vw,1.4rem);margin-top:12px}
+.pinned .foto{min-height:0}.pinned .seg{grid-area:s;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:-18px}.seg i{font-style:normal;font-size:.94rem;color:var(--dm);padding-top:10px;position:relative}.seg i::before,.seg i::after{content:"";position:absolute;inset:0 0 auto;height:2px;background:var(--dl)}.seg i::after{background:var(--gold);transform:scaleX(var(--p,0));transform-origin:0 50%}
+
+/* a tropa anda com a rolagem */
+.cine{position:relative}
+.cs{position:relative;height:78vh;overflow:hidden;overflow:clip}
+.cs .f{position:absolute;inset:0 6px;background:var(--navy);border-radius:16px;overflow:hidden}
+.cs .f::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,21,48,.7) 0%,rgba(9,21,48,.34) 48%,rgba(9,21,48,.5) 100%)}
+.cs .big{position:absolute;left:0;right:0;text-align:center;padding:0 20px;font-size:clamp(2.3rem,7.4vw,7.4rem);color:#fff;text-shadow:0 2px 40px rgba(9,21,48,.55)}
+.c1{display:none}.c2{top:20%;font-size:clamp(2.1rem,5.6vw,5.6rem)!important}
+.c2>span{display:block;max-width:13em;margin-inline:auto}
+.mv .c1{display:block;top:50%;transform:translateY(-50%)}.c1 span{display:block;will-change:transform}
+.cine{--ch:100vh}.mv .cine{height:calc(var(--ch)*2 + 50vh);margin-bottom:calc(var(--ch)*-1)}
+.mv .cs{position:sticky;top:0;height:var(--ch)}
+.mv .cs .f{inset:0;border-radius:0;clip-path:inset(var(--cy,0) var(--cx,0) round 16px)}
+
+/* venda */
+.venda{background:#fff;border-radius:16px;margin-inline:6px;position:relative;z-index:2;scroll-margin-top:-20px}
+.mv .venda{padding-top:calc(var(--sp) + 12px);min-height:100vh}.mv .venda>.w{width:100%}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 24px;flex-wrap:wrap;margin-bottom:clamp(26px,3.4vw,48px)}
+.vg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px)}
+.vg>.m{min-height:420px}.vg>.m video{position:absolute;inset:0}
+.lot .pq{margin:8px 0 0}.dir b,.lig b{font-weight:600}.lig{border-color:rgba(255,255,255,.6)}
+.lot{padding:26px 0 32px;position:relative}.lot>.tk{position:absolute;top:0;left:0}.lot:last-child{border-bottom:1px solid var(--line)}
+.lot .big{font-size:clamp(1.9rem,3.2vw,2.75rem)}.lot p{margin:10px 0 20px;color:var(--mut)}
+dl{margin:16px 0 22px}dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--line)}dl div:first-child{border:0}dt{color:var(--mut)}dd{margin:0;font-weight:500;text-align:right}
+
+/* criação */
+#criacao{padding-bottom:24px}
+.fases{margin-top:clamp(28px,3.4vw,48px)}.trio{display:none}
+.etapa{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);grid-template-rows:auto 1fr;gap:16px 28px;margin-bottom:clamp(36px,5vw,64px);position:relative}
+.etapa>.big{font-size:clamp(2.1rem,4vw,3.2rem)}.tx p{color:var(--mut);font-size:1.08rem;line-height:1.45;margin-bottom:20px;max-width:30ch}
+.duo{grid-area:1/2/3/3;display:grid;grid-template-columns:1fr 1fr;gap:12px}.duo .m{aspect-ratio:4/5}
+.pinned .fases{height:260vh;margin-top:8px}
+.pinned .pin{position:sticky;top:0;height:100vh}
+.pinned .trio{display:block;position:absolute;left:0;top:96px;width:24%;font:italic 700 clamp(2.75rem,5vw,4.75rem)/1.05 Bitter,Georgia,serif;letter-spacing:-.012em}
+.pinned .trio span{display:block;padding:12px 0 15px;position:relative;color:rgba(9,21,48,calc(.52 + var(--o,0)*.48))}
+.pinned .trio span::before,.pinned .trio span::after{content:"";position:absolute;left:0;right:12%;bottom:0;height:2px;background:var(--line)}.pinned .trio span::after{background:var(--gold);transform:scaleX(var(--p,0));transform-origin:0 50%}
+.pinned .etapa{position:absolute;inset:96px 0 28px;margin:0;pointer-events:none;grid-template-columns:24% minmax(0,1fr)}
+.pinned .etapa>.big{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pinned .tx{align-self:end;grid-area:2/1;padding-right:14px}.pinned .duo .m{aspect-ratio:auto;height:100%}
+.pinned .duo .m>*{will-change:transform}
+
+/* marca */
+.marca{overflow-x:clip}.marca h2{text-align:center;max-width:14em;margin-inline:auto}
+.mg{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,6fr) minmax(0,3fr);gap:14px;margin-top:clamp(30px,4vw,56px);align-items:center}
+.mg .c{aspect-ratio:1/.98;z-index:1}.mg .c img{object-position:50% 66%}.mg .m{background:transparent}
+.mg .l,.mg .r{aspect-ratio:4/5}.mg .l{align-self:start}.mg .r{align-self:end}.mg .l img{object-position:50% 62%}
+.leg{max-width:36em;margin:26px auto 0;font-size:clamp(1.06rem,1.5vw,1.3rem);line-height:1.4;color:var(--mut);text-align:center}.leg b{font-weight:500;color:var(--ink)}
+
+/* como comprar: a linha avança e acende cada passo */
+.jor{overflow:clip}.js1{position:relative;overflow:hidden;overflow:clip;border-radius:16px;padding-block:var(--sp)}
+.jb{position:absolute;inset:0}.jb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,21,48,.72),rgba(9,21,48,.86) 55%,rgba(9,21,48,.96))}
+.js1>.w{position:relative}
+.tri{position:relative;margin:clamp(24px,3.4vw,48px) 0 26px}
+.fio{position:absolute;left:21px;top:22px;bottom:30px;width:2px;background:rgba(255,255,255,.22)}.fio::after{content:"";position:absolute;inset:0;background:var(--gold);transform:scaleY(var(--p,1));transform-origin:50% 0}
+.steps{list-style:none;margin:0;padding:0;position:relative}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding-bottom:26px}.steps li:last-child{padding-bottom:8px}
+.nn{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:var(--navy);font:italic 700 1.25rem/1 Bitter,Georgia,serif;transition:color .6s,border-color .6s}
+.hit .nn{border-color:var(--gold);color:var(--gold)}
+.steps h3{font:italic 700 clamp(1.4rem,2vw,1.9rem)/1.15 Bitter,Georgia,serif;margin:0;padding-top:8px}.steps p{color:var(--dm);margin-top:6px}
+.mv .steps li>div{opacity:.74;transition:opacity .7s,transform .9s var(--e)}.mv .steps .hit>div{opacity:1;transform:none}
+.pinned .jor{height:230vh}.pinned .js1{position:sticky;top:0;height:100vh;display:flex;align-items:center;padding-block:84px 30px}.pinned .js1>.w{width:100%}
+.pinned .tri{margin:clamp(20px,4vh,52px) 0 clamp(20px,4vh,44px)}
+.pinned .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}.pinned .steps li{display:block;padding:0}.pinned .steps li>div{padding-top:20px;transform:translateY(26px)}.pinned .steps .hit>div{transform:none}
+.pinned .nn{display:block;width:auto;height:auto;border:0;border-radius:0;background:none;font-size:clamp(4rem,7vw,7rem);letter-spacing:-.03em;color:rgba(255,255,255,.3);padding-bottom:26px}.pinned .hit .nn{color:#fff}
+.pinned .fio{left:0;right:0;top:calc(clamp(4rem,7vw,7rem) + 25px);bottom:auto;width:auto;height:2px}.pinned .fio::after{transform:scaleX(var(--p,1));transform-origin:0 50%}
+.pinned .jor h2{font-size:clamp(2.4rem,5.4vw,5rem)}
+
+/* localização */
+.loc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center}
+.loc .t>*+*{margin-top:18px}
+.map{background:#fff;border-radius:14px;padding:clamp(8px,2vw,28px)}
+.map svg{display:block;width:100%;height:auto}.map text{font:500 17px Montserrat,sans-serif;fill:var(--ink)}.map .s{font-weight:400;font-size:15px;fill:#434d66}
+.map p{font-size:.88rem;color:var(--mut);padding:6px 8px}
+
+/* perguntas */
+.faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,5vw,84px)}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:18px 0;font-weight:500;font-size:1.06rem}summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:9px;height:9px;margin:5px 5px 0;border:solid var(--mut);border-width:0 1.6px 1.6px 0;transform:rotate(45deg);transition:transform .25s}details[open] summary::after{transform:translateY(5px) rotate(225deg)}
+details p{padding:0 40px 20px 0;color:var(--mut)}
+
+/* contato */
+.ct{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-areas:"h f" "d f";grid-template-rows:auto 1fr;gap:clamp(24px,3vw,44px) clamp(32px,6vw,100px)}
+.ch{grid-area:h}.ch p{margin-top:16px;color:var(--dm);max-width:38ch;font-size:1.1rem}
+.cf{grid-area:f;scroll-margin-top:96px}.dir{grid-area:d;display:flex;flex-direction:column}
+.dir a,.dir .l{display:flex;justify-content:space-between;gap:4px 20px;flex-wrap:wrap;padding:15px 0;border-top:1px solid var(--dl);text-decoration:none}
+.dir span{color:var(--dm)}.dir b{font-weight:500}.dir a:hover b{text-decoration:underline;text-underline-offset:4px}
+.dir .m{flex:1;min-height:200px;margin-top:14px;background:var(--navy2)}.dir .m img{position:absolute;inset:0;object-position:50% 30%}
+form,.ok{background:#fff;color:var(--ink);border-radius:14px;padding:clamp(18px,2.8vw,40px)}
+fieldset{border:0;padding:0;margin:0 0 20px}legend,label.f{font-weight:500;font-size:.94rem;padding:0;margin-bottom:8px;display:block}small{font-weight:400;font-size:.94rem;color:var(--mut)}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chips label{position:relative;cursor:pointer}.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.chips span{height:100%;display:flex;align-items:center;min-height:50px;padding:10px 14px;border:1px solid var(--fl);border-radius:6px;line-height:1.25;transition:background .2s,color .2s}
+.chips input:checked+span{border-color:var(--navy);background:var(--navy);color:#fff}.chips input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.mais{border:0!important}.mais>summary{padding:4px 0 16px;font-size:.94rem;justify-content:flex-start;gap:12px}.mais>summary small{font-weight:400}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;align-items:start}
+.fd{margin-bottom:16px}
+.fd input,.fd textarea{width:100%;min-height:50px;border:1px solid var(--fl);border-radius:6px;padding:12px 14px;background:#fff;font-size:1rem}.fd textarea{min-height:78px;resize:vertical;display:block}
+.fd input:focus,.fd textarea:focus{outline:2px solid var(--navy);outline-offset:-1px}
+.fd [aria-invalid=true]{border-color:#b3261e}.er{color:#b3261e;font-size:.88rem;margin-top:6px}.er:empty{display:none}
+form .btn{width:100%;min-height:54px}
+.lg{font-size:.88rem;color:var(--mut);margin-top:12px}
+.ok pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:var(--bg);border-radius:8px;padding:18px;margin:18px 0}
+.ok h3{font-size:1.5rem;font-weight:500;margin:0;line-height:1.2}.ok p{color:var(--mut);margin-top:10px}.ok .row .btn{flex:1 1 auto;white-space:nowrap}
+
+footer{padding-top:48px;overflow:hidden}
+.fg{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.fg h3{font-size:.88rem;color:var(--mut);font-weight:400;border-bottom:1px solid var(--line);padding:0 0 12px;margin:0 0 6px}
+.fg a{display:flex;align-items:center;min-height:44px;text-decoration:none;overflow-wrap:anywhere}.fg a:hover{text-decoration:underline;text-underline-offset:4px}
+.fg img{width:148px;height:144px;object-fit:contain}
+.cp{border-top:1px solid var(--line);margin-top:32px;padding-top:18px;font-size:.88rem;color:var(--mut)}
+.wm{margin-top:clamp(28px,4vw,56px);font:italic 700 9.6vw/1 Bitter,Georgia,serif;letter-spacing:-.02em;text-align:center;white-space:nowrap;color:var(--navy);overflow:hidden}.wm span{display:inline-block;padding-bottom:.12em;white-space:pre}
+.bar{display:none}
+
+/* revelação dos títulos por linha */
+.ln{display:block;overflow:hidden;overflow:clip;padding-bottom:.16em;margin-bottom:-.16em}.ln>span{display:block;transform:translateY(112%);transition:transform 1.05s cubic-bezier(.16,.84,.24,1);transition-delay:calc(var(--i)*95ms)}.in .ln>span{transform:none}
+
+/* ===== barras de progresso ===== */
+#pgb{position:fixed;inset:0 0 auto;height:4px;z-index:60;pointer-events:none;background:rgba(133,141,160,.28)}#pgb i{display:block;height:100%;background:var(--gold);transform:scaleX(var(--pg,0));transform-origin:0 50%}
+#rail{display:none}
+.tk{display:block;position:relative;height:2px;width:100%;background:var(--line);border-radius:2px}.dark .tk{background:var(--dl)}.tk::after,.cb i,.fpb i{content:"";display:block;height:100%;background:var(--gold);transform:scaleX(var(--p,0));transform-origin:0 50%}
+.faq details:first-of-type{border-top:0}.marca .tk{margin-top:22px}.fp>.tk{display:none}
+.cb{height:3px;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden}.cs .cb{position:absolute;left:50%;bottom:11%;width:min(620px,64%);transform:translateX(-50%);display:none}.mv .cs .cb{display:block}
+@media(min-width:1200px){.mv #rail{position:fixed;right:9px;top:50%;transform:translateY(-50%);z-index:43;display:flex;flex-direction:column}
+ #rail a{position:relative;width:30px;height:26px;display:grid;justify-items:end;align-items:center}#rail a::before{content:"";width:12px;height:2px;background:#858da0;transition:width .4s var(--e),background .3s}#rail .at::before,#rail a:hover::before{width:24px;background:var(--gold)}
+ #rail span{position:absolute;right:34px;background:var(--navy);color:#fff;font-size:.88rem;white-space:nowrap;padding:6px 11px;border-radius:5px;opacity:0;visibility:hidden;transform:translateX(6px);transition:.25s;box-shadow:0 0 0 1px rgba(255,255,255,.2)}#rail a:hover span,#rail a:focus-visible span{opacity:1;visibility:visible;transform:none}}
+/* fichas */
+.reb span{display:inline-block}.reb>span{margin-right:22px}.reb .ph{display:inline}.reb{grid-area:n;color:var(--dm);line-height:2;max-width:44em}.fp{grid-template-areas:"p f" "n f" "r f"}.pinned .fp{grid-template-areas:"p f" "n f" "r f" "s f"!important;grid-template-rows:auto auto 1fr auto!important;row-gap:22px}
+.cl{position:absolute;left:0;right:0;bottom:calc(11% + 30px);text-align:center;color:#fff;z-index:1;padding-inline:20px}
+.mf{width:100%;border-collapse:collapse;margin:12px 0 20px;table-layout:fixed}.mf th,.mf td{padding:9px 10px 9px 0;text-align:left;vertical-align:top;border-top:1px solid var(--line);line-height:1.7}.mf thead>*>*{border:0;font-weight:600}.mf tbody th{font-weight:400;color:var(--mut)}.mf tr>:first-child{width:27%}
+.tc dl{margin:6px 0 14px}.tc dl div{padding:7px 0}.tc .btn{width:100%}
+.lk{margin-top:18px}.lk a{display:inline-block;padding:8px 0;font-weight:500;text-underline-offset:4px}.docs{scroll-margin-top:96px}.org{margin-top:14px}.tc h4 .ph+.ph{font-weight:500;font-size:.94rem;margin-left:4px}.dep figcaption>*{display:inline-block;margin:0 14px 6px 0;font-weight:500}
+.cond{display:grid;grid-template-columns:repeat(4,1fr);gap:0 16px;margin:28px 0 0;border-top:2px solid var(--navy)}.cond div{border:0;padding:16px 0 0;flex-wrap:wrap;justify-content:flex-start;gap:4px 12px}.cond dt{color:var(--ink);font-weight:600}
+.etapa .tx .ph{display:inline-block;margin-top:8px}
+.dep{margin:clamp(26px,3vw,44px) auto 0;max-width:46em;text-align:center}.dep blockquote{margin:0;font:italic 700 clamp(1.4rem,2.4vw,2.1rem)/1.5 Bitter,Georgia,serif}.dep blockquote .ph{font-weight:700}.dep figcaption{margin-top:12px}
+.docs h2,.pg h2{font-size:clamp(1.8rem,3.2vw,2.7rem)}.pg>.tk{margin-top:22px}.docs dl{margin:22px 0 0;border-top:1px solid var(--line)}.docs dt{color:var(--ink);font-weight:500}
+.chips label:last-child:nth-child(odd){grid-column:1/-1}
+/* dados que a fazenda ainda vai informar */
+.ph{display:inline;font-style:normal;font-weight:500;color:#6b4d10;background:#fbf3e0;border:1px dashed #b98d3c;border-radius:4px;padding:1px 6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.dark .ph{color:#f3deb0;background:rgba(201,160,82,.14);border-color:var(--gold)}
+.cat{margin-top:clamp(26px,3.6vw,52px)}.cat>.big{font-size:clamp(1.9rem,3.2vw,2.75rem)}
+.tcs{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tc{will-change:transform}
+.tf{aspect-ratio:3/2;border:1.5px dashed #b98d3c;border-radius:14px;background:#fbf8f0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:16px;overflow:hidden}.tf img{border-radius:12px}.tf .ph{border:0;background:none}.tf svg{width:34px;height:34px;fill:none;stroke:#b98d3c;stroke-width:1.4}
+.tc h4{margin:14px 0 8px;font-weight:600;font-size:1.06rem}.tc p{line-height:1.8}.tb{display:none;background:var(--line);margin-top:16px}
+.cz{margin-top:22px}.zi{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;flex:none}
+.resp{display:flex;gap:16px;align-items:center;margin-top:24px}.rf{width:76px;height:76px;border-radius:50%;border:1.5px dashed var(--gold);display:grid;place-items:center;flex:none;overflow:hidden}.rf .ph{border:0;background:none;padding:0}.resp b,.resp>div>span{display:block;line-height:1.75}.resp b{font-weight:600}
+.fpb{position:relative;height:4px;border-radius:4px;background:var(--line);margin-bottom:44px}.fpb i{border-radius:4px;transition:transform .5s var(--e)}.fpb span{position:absolute;left:0;top:14px;font-size:.88rem;color:var(--mut)}
+#av{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);opacity:0;visibility:hidden;z-index:70;background:var(--navy);color:#fff;border:1px solid var(--gold);border-radius:8px;padding:13px 18px;width:max-content;max-width:calc(100vw - 32px);transition:.3s}#av.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+
+@media(prefers-reduced-motion:no-preference){
+ .js .hl i{animation:lin 1.2s .25s cubic-bezier(.16,.84,.24,1) backwards}.js .hl+.hl i{animation-delay:.37s}
+ .js .hero>.bg{animation:abre 1.5s cubic-bezier(.7,0,.15,1) backwards}
+ .js .hb>*{animation:sobe .9s .6s var(--e) backwards}.js .hb>div{animation-delay:.68s}.js .hb>.cue{animation-delay:.85s}
+ .js .nav{animation:desce .8s .1s var(--e) backwards}
+ .hero .btn .ar{animation:dn 1.3s 1.8s cubic-bezier(.5,0,.2,1) 3}.hero .btn:hover .ar{animation:dn 1s infinite}
+ .cue i::after{animation:fio 2.2s cubic-bezier(.6,0,.2,1) infinite}
+}
+@keyframes lin{from{transform:translateY(112%)}}@keyframes abre{from{clip-path:inset(34% 26% 24% round 16px)}to{clip-path:inset(0 round 16px)}}
+@keyframes dn{0%,100%{transform:none}50%{transform:translateY(5px)}}
+@keyframes fio{0%{transform:translateY(-100%)}55%,60%{transform:none}100%{transform:translateY(100%)}}
+@keyframes sobe{from{opacity:0;transform:translateY(26px)}}@keyframes desce{from{transform:translateY(-110%)}}
+@media(min-height:600px){.mv .hero{position:sticky;top:6px}}
+
+@media(max-width:980px){
+ .nav{gap:12px;padding-left:12px}.nav nav,.nav .k.x{display:none}.nav nav{margin:0}
+ #mt{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--fl);border-radius:5px;background:none;cursor:pointer;padding:0}
+ #mt i,#mt i::before{display:block;width:18px;height:1.6px;background:var(--ink);content:"";transition:transform .3s}#mt i{transform:translateY(-3px)}#mt i::before{transform:translateY(6px)}
+ .open #mt i{transform:rotate(45deg)}.open #mt i::before{transform:rotate(-90deg)}
+ .min .logo .k{grid-template-columns:minmax(0,1fr);opacity:1;visibility:visible}
+ .open .nav{flex-wrap:wrap;width:min(420px,calc(100vw - 24px));box-shadow:0 20px 60px rgba(9,21,48,.3)}.open .nav nav{display:flex;flex-direction:column;order:9;width:100%;padding-bottom:6px}
+ .open nav .k{grid-template-columns:minmax(0,1fr);opacity:1;visibility:visible}.open .nav nav a,.so{border-top:1px solid var(--line);font-size:1.06rem;padding:13px 0;color:var(--ink)}
+ .open .so{display:block;background:none;border-width:1px 0 0;text-align:left;cursor:pointer;min-height:44px}
+ #rail{display:none!important}.cue{position:absolute;right:20px;top:18px}.cue span{display:none}.cue i{height:64px}#pp{display:none}#pp2{display:grid;position:absolute;right:14px;bottom:18px}
+ .vg,.loc,.faq,.ct{grid-template-columns:minmax(0,1fr)}
+ .ct{grid-template-areas:"h" "f" "d"}.vg>.m{min-height:0;aspect-ratio:16/10}
+ .dir .m{display:none}.fg{grid-template-columns:1fr 1fr}
+}
+@media(max-width:680px){
+ :root{--sp:44px}
+ .nav{width:calc(100vw - 24px)}.logo{margin-right:auto;font-size:.88rem}.nav>.btn{display:none}
+ .hero{min-height:calc(100vh - 54px);min-height:calc(100svh - 54px)}.hero h1{padding-top:104px}
+ .bg::after{background:linear-gradient(180deg,rgba(9,21,48,.66) 0%,rgba(9,21,48,.36) 34%,rgba(9,21,48,.05) 50%,rgba(9,21,48,.72) 70%,rgba(9,21,48,.97) 100%)}
+ .hb{flex-direction:column;align-items:flex-start;gap:12px}.hb>img{width:80px;height:78px}.hb>div{width:100%}.hb p{margin-bottom:14px;padding-right:0}
+ .hb .row{gap:8px}.hb .btn{flex:1 1 100%}#pp2{top:72px;bottom:auto;right:12px}
+ .fp{grid-template-columns:minmax(0,1fr);grid-template-areas:"p" "f" "r";gap:22px}.foto{aspect-ratio:16/9}.foto img{object-position:50% 78%}
+ .rol{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;gap:12px}.rol li{border:0;padding:0}.rol .big{font-size:1.75rem;white-space:nowrap}.rol span{font-size:.94rem;line-height:1.3;margin-top:4px;max-width:7.5em}
+ .cine{--ch:54vh}.cs video{object-position:50% 30%}.mv .cine{height:calc(var(--ch)*2 + 3vh)}.mv .c1{display:none}.cs .c2{top:26%}.mv .venda{min-height:0}
+ .lot{padding:20px 0 24px}.lot .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.lot .row .btn{padding-inline:6px;font-size:.94rem}.lot>.btn{width:100%}dl{margin:8px 0 16px}
+ /* etapas viram cartões que se empilham */
+ .etapa{display:block;height:clamp(226px,29vh,250px);border-radius:16px;overflow:hidden;color:#fff;background:var(--navy);margin-bottom:12px;transform-origin:50% 0}
+ .mv .etapa{position:sticky;top:calc(70px + var(--n)*10px)}
+ .etapa .duo{position:absolute;inset:0;display:block}.duo .m{aspect-ratio:auto;height:100%;border-radius:0}.duo .m.s2{display:none}
+ .duo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,21,48,.05) 30%,rgba(9,21,48,.88) 78%)}
+ .etapa>.big,.etapa>.tx{position:absolute;left:18px;right:18px;z-index:1}.etapa>.tx{bottom:18px}.etapa>.big{top:18px;font-size:2.2rem;text-shadow:0 2px 18px rgba(9,21,48,.75)}
+ .tx p{color:#eef0f6;margin-bottom:14px;max-width:none}.tx .btn{display:none}.tx p{margin:0!important}
+ .marca h2{text-align:left}.mg{grid-template-columns:minmax(0,1fr)}.mg .c{aspect-ratio:16/10.5}.mg .l,.mg .r{display:none}.leg{text-align:left;margin-top:14px}.dk{display:none!important}
+ .jor .btn{width:100%}
+ .map text{font-size:30px}.map .s{font-size:28px;fill:var(--ink)}.loc .row .btn{flex:1 1 auto}
+ details p{padding-right:16px}
+ .fg{display:none}footer{padding-top:28px}.cp{border:0;margin:0;padding:0}
+ body{padding-bottom:76px}
+ .bar{display:grid;grid-template-columns:auto 1fr;gap:8px;position:fixed;inset:auto 0 0;z-index:40;background:rgba(243,244,246,.97);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);transition:transform .3s,visibility .3s}
+ .bar.off{transform:translateY(110%);visibility:hidden}
+}
+@media(max-width:680px){
+ .fp{grid-template-areas:"p" "f" "k" "r" "n"!important}.reb{line-height:1.9;font-size:.98rem}.cond{grid-template-columns:1fr 1fr;gap:4px 14px}.cond div{display:block;padding:12px 0 0}.cond dd{text-align:left;margin-top:2px}.dep{text-align:left}.mf{font-size:.94rem}.mf th,.mf td{padding-right:6px}
+ .cl{font-size:.94rem;bottom:calc(11% + 20px)}.fp>.tk{display:block;grid-area:k}.fp{gap:20px}
+  .tcs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(var(--g)*-1 + 6px);padding-inline:calc(var(--g) - 6px);scroll-padding-inline:calc(var(--g) - 6px);scrollbar-width:none}.tcs::-webkit-scrollbar{display:none}.tc{flex:0 0 82%;scroll-snap-align:start}.tb{display:block}
+ .lot dl div{padding:8px 0}.lot:last-child{padding-bottom:0}
+ .etapa::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--gold);transform:scaleX(var(--p,0));transform-origin:0 50%;z-index:2}
+ .cz{display:grid;gap:8px}.loc .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.loc .row .btn{padding-inline:8px;font-size:.94rem}.dir .l{display:none!important}.marca .tk{margin-top:16px}#localizacao{padding-top:var(--sp)}
+ .bar{grid-template-columns:1fr 1.4fr}
+ .vg>.m{display:none}.lk{margin-top:12px}.dir .wa,.dir .tel{display:none}
+}
+@media(max-width:400px){.f2.t{grid-template-columns:minmax(0,1fr)}}
+@media(max-height:599px){.hero{min-height:0}.hero h1{padding-top:84px;font-size:clamp(2rem,5vw,3.4rem)}.hb>img,.hb p{display:none}.hb .btn{flex:0 1 auto}.hb .row{flex-direction:row}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+/* aviso de prévia: retirar na versão final */
+#pv{position:fixed;inset:0 0 auto;z-index:55;height:32px;display:flex;align-items:center;justify-content:center;background:#091530;color:#fff;font-size:.8125rem;line-height:1;padding:4px 12px 0;white-space:nowrap}
+header{top:32px}#pp2{margin-top:32px}html{scroll-padding-top:120px}#pv b{font-weight:600;margin-right:.4em}
+@media(max-width:599px){#pv .d{display:none}}
+</style>
+</head>
+<body>
+<div id="pv" role="note"><b>Prévia em teste.</b><span>Contatos e dados em validação<span class="d">, não usar para compra</span>.</span></div>
+<div id="pgb" aria-hidden="true"><i></i></div>
+<nav id="rail" aria-label="Seções da página"><a href="#topo"><span>Início</span></a><a href="#fazenda"><span>A fazenda</span></a><a href="#venda"><span>À venda</span></a><a href="#criacao"><span>Criação</span></a><a href="#comprar"><span>Como comprar</span></a><a href="#localizacao"><span>Localização</span></a><a href="#contato"><span>Contato</span></a></nav>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header id="hd"><div class="nav">
+ <a class="logo" href="#topo" aria-label="Fazenda São Leopoldo Mandic, início"><img src="assets/brasao-fslm.svg" alt=""><span class="k"><span>Fazenda<br>São Leopoldo Mandic</span></span></a>
+ <nav id="mn" aria-label="Principal"><span class="k"><a href="#fazenda">A fazenda</a></span><a href="#venda">À venda</a><span class="k"><a href="#criacao">Criação</a></span><span class="k"><a href="#localizacao">Localização</a></span><a class="so" href="#pedido">Falar com a fazenda</a><button class="so" id="pp3" type="button">Pausar vídeos</button></nav>
+ <button id="mt" aria-label="Abrir menu" aria-expanded="false" aria-controls="mn"><i></i></button>
+ <button id="pp" class="pp" type="button" aria-label="Pausar vídeos"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/></svg></button>
+ <a class="btn b1" href="#pedido">Falar com a fazenda</a>
+</div></header>
+
+<main id="conteudo">
+<div class="rail" id="topo"><section class="dark hero" id="hero">
+ <div class="bg"><video data-src="assets/hero.mp4" data-src-m="assets/hero-m.mp4" data-poster-m="assets/hero-m.jpg" poster="assets/hero.jpg" muted loop playsinline aria-hidden="true"></video></div>
+ <h1><span class="hl"><span><i>Nelore FSLM, do nosso</i></span></span> <span class="hl"><span><i>pasto para o seu rebanho</i></span></span></h1>
+ <button id="pp2" class="pp" type="button" aria-label="Pausar vídeos"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/></svg></button>
+ <div class="hb">
+  <img src="assets/logo-fslm.svg" alt="Logo FSLM, Fazenda São Leopoldo Mandic">
+  <div><p>Touros de 24 a 36 meses, machos e fêmeas à venda em Descalvado, interior de São Paulo.</p>
+  <div class="row"><a class="btn b2" href="#venda">Veja os animais à venda <svg class="ar" viewBox="0 0 14 16" aria-hidden="true"><path d="M7 1v13M1.5 8.8 7 14.2l5.5-5.4"/></svg></a><a class="btn b3" href="#fazenda">Descubra a fazenda <svg class="ar" viewBox="0 0 14 16" aria-hidden="true"><path d="M7 1v13M1.5 8.8 7 14.2l5.5-5.4"/></svg></a></div></div>
+  <a class="cue" href="#fazenda"><span>Role e percorra<br>a fazenda</span><i></i></a>
+ </div>
+</section>
+
+<section class="dark about" id="fazenda"><div class="fx" id="fx"><div class="fp w">
+ <p id="fala"><b>Pecuária de corte com a mata em pé.</b> A fazenda do grupo da Faculdade São Leopoldo Mandic cria Nelore entre reservas florestais e hídricas, com manejo ambiental e bem-estar animal.</p>
+ <p class="reb"><span>Seleção de Nelore desde <span class="ph" data-d="nelore_desde">[ano]</span></span> <span>Rebanho: <span class="ph" data-d="rebanho">[000 matrizes]</span></span> <span>Vendas: <span class="ph" data-d="touros_ano">[00 touros por ano]</span></span> <span>Quem cuida do gado: <span class="ph" data-d="responsavel_gado">[nome e função]</span></span></p>
+ <div class="foto m" id="ft"><img src="assets/reserva.jpg" alt="Gado branco no pasto diante de um paredão de rocha cercado de mata" loading="lazy"></div>
+ <i class="tk" aria-hidden="true"></i><ul class="rol" id="rol"><li><b class="big">1.107 ha</b><span>de área</span></li><li><b class="big">377 ha</b><span>de reserva florestal</span></li><li><b class="big">1998</b><span>aquisição da fazenda</span></li></ul>
+ <div class="seg" id="seg" aria-hidden="true"><i>1.107 ha</i><i>377 ha</i><i>1998</i></div>
+</div></div></section></div>
+
+<section class="cine" id="cine"><div class="cs" id="cs"><div class="f"><video id="tropa" data-scrub data-src="assets/tropa.mp4" data-src-m="assets/tropa-m.mp4" data-poster-m="assets/tropa-m.jpg" poster="assets/tropa.jpg" muted playsinline preload="auto" aria-hidden="true"></video></div>
+ <div class="big c1" aria-hidden="true"><span>O rebanho</span><span>em movimento</span></div><h2 class="big c2"><span>Veja o gado andando, do jeito que ele é</span></h2><p class="cl">Lote do vídeo: <span class="ph" data-d="video_lote">[categoria, 00 cabeças, 000 kg]</span></p><div class="cb" id="cb" aria-hidden="true"><i></i></div></div></section>
+
+<section class="venda sec" id="venda"><div class="w">
+ <div class="head"><h2 class="sp">Gado Nelore à venda</h2><p class="mut">Lista atualizada em <span class="ph" data-d="atualizado">[mês/ano]</span></p></div>
+ <div class="vg"><div class="m px cv"><video data-src="assets/nuvens.mp4" poster="assets/nuvens.jpg" muted loop playsinline aria-hidden="true"></video></div>
+ <div><div class="lot"><i class="tk" aria-hidden="true"></i><h3 class="big">Touros</h3><p class="pq">Criados a pasto e prontos para o acasalamento.</p><dl><div><dt>Idade</dt><dd>24 a 36 meses</dd></div><div><dt>Andrológico, brucelose e tuberculose</dt><dd><span class="ph" data-d="touros_exames">[resultado e data]</span></dd></div><div><dt>Registro e DEPs</dt><dd><span class="ph" data-d="touros_registro">[associação e programa]</span></dd></div><div><dt>Vacas por touro</dt><dd><span class="ph" data-d="touros_vacas">[00 na estação]</span></dd></div><div><dt>Se não cobrir</dt><dd><span class="ph" data-d="garantia">[troca: prazo e condição]</span></dd></div><div><dt>Disponíveis</dt><dd><span class="ph" data-d="touros_qtd">[00 touros]</span></dd></div><div><dt>Preço</dt><dd><span class="ph" data-d="touros_preco">[R$ 00.000 por cabeça]</span></dd></div></dl><a class="btn b1" href="#pedido" data-int="Touros">Consultar touros</a></div>
+ <div class="lot"><i class="tk" aria-hidden="true"></i><h3 class="big">Machos e fêmeas</h3><p class="pq">Venda permanente.</p><table class="mf"><thead><tr><td></td><th scope="col">Machos</th><th scope="col">Fêmeas</th></tr></thead><tbody><tr><th scope="row">Categoria</th><td><span class="ph" data-d="machos_tipo">[garrote, boi]</span></td><td><span class="ph" data-d="femeas_tipo">[novilha, vaca]</span></td></tr><tr><th scope="row">Idade e peso</th><td><span class="ph" data-d="machos_peso">[00 m, 000 kg]</span></td><td><span class="ph" data-d="femeas_peso">[00 m, 000 kg]</span></td></tr><tr><th scope="row">Situação</th><td><span class="ph" data-d="machos_situacao">[a pasto]</span></td><td><span class="ph" data-d="femeas_situacao">[prenhe]</span></td></tr><tr><th scope="row">Exames</th><td><span class="ph" data-d="machos_exames">[data]</span></td><td><span class="ph" data-d="femeas_exames">[data]</span></td></tr><tr><th scope="row">Disponíveis</th><td><span class="ph" data-d="machos_qtd">[000]</span></td><td><span class="ph" data-d="femeas_qtd">[000]</span></td></tr><tr><th scope="row">Preço</th><td><span class="ph" data-d="machos_preco">[R$ 000/@]</span></td><td><span class="ph" data-d="femeas_preco">[R$ 0.000/cab.]</span></td></tr></tbody></table><div class="row"><a class="btn b4" href="#pedido" data-int="Machos">Consultar machos</a><a class="btn b4" href="#pedido" data-int="Fêmeas">Consultar fêmeas</a></div></div></div></div>
+ <div class="cat"><h3 class="big">Touros em destaque</h3><ul class="tcs" id="tcs" tabindex="0" aria-label="Touros em destaque"><li class="tc"><div class="tf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3.5L9 5h6l1.500 2H20v12H4z"/><circle cx="12" cy="13" r="3.500"/></svg><span class="ph" data-d="touro1_foto">[Foto ou vídeo do touro 1: inteiro, de lado]</span></div><h4><span class="ph" data-d="touro1_nome">[Nome e registro]</span> <span class="ph" data-d="touro1_situacao">[disponível]</span></h4><dl><div><dt>Pai e mãe</dt><dd><span class="ph" data-d="touro1_pais">[nomes]</span></dd></div><div><dt>Idade e peso</dt><dd><span class="ph" data-d="touro1_peso">[00 meses, 000 kg]</span></dd></div><div><dt>DEPs e CE</dt><dd><span class="ph" data-d="touro1_deps">[top 00%, 00 cm]</span></dd></div><div><dt>Andrológico</dt><dd><span class="ph" data-d="touro1_andro">[apto, mês/ano]</span></dd></div><div><dt>Preço</dt><dd><span class="ph" data-d="touro1_preco">[R$ 00.000]</span></dd></div></dl><a class="btn b4 wa" href="#pedido" data-int="Touros" data-obs="Touro em destaque 1" target="_blank" rel="noopener">Perguntar no WhatsApp</a></li><li class="tc"><div class="tf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3.5L9 5h6l1.500 2H20v12H4z"/><circle cx="12" cy="13" r="3.500"/></svg><span class="ph" data-d="touro2_foto">[Foto ou vídeo do touro 2: inteiro, de lado]</span></div><h4><span class="ph" data-d="touro2_nome">[Nome e registro]</span> <span class="ph" data-d="touro2_situacao">[disponível]</span></h4><dl><div><dt>Pai e mãe</dt><dd><span class="ph" data-d="touro2_pais">[nomes]</span></dd></div><div><dt>Idade e peso</dt><dd><span class="ph" data-d="touro2_peso">[00 meses, 000 kg]</span></dd></div><div><dt>DEPs e CE</dt><dd><span class="ph" data-d="touro2_deps">[top 00%, 00 cm]</span></dd></div><div><dt>Andrológico</dt><dd><span class="ph" data-d="touro2_andro">[apto, mês/ano]</span></dd></div><div><dt>Preço</dt><dd><span class="ph" data-d="touro2_preco">[R$ 00.000]</span></dd></div></dl><a class="btn b4 wa" href="#pedido" data-int="Touros" data-obs="Touro em destaque 2" target="_blank" rel="noopener">Perguntar no WhatsApp</a></li><li class="tc"><div class="tf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3.5L9 5h6l1.500 2H20v12H4z"/><circle cx="12" cy="13" r="3.500"/></svg><span class="ph" data-d="touro3_foto">[Foto ou vídeo do touro 3: inteiro, de lado]</span></div><h4><span class="ph" data-d="touro3_nome">[Nome e registro]</span> <span class="ph" data-d="touro3_situacao">[disponível]</span></h4><dl><div><dt>Pai e mãe</dt><dd><span class="ph" data-d="touro3_pais">[nomes]</span></dd></div><div><dt>Idade e peso</dt><dd><span class="ph" data-d="touro3_peso">[00 meses, 000 kg]</span></dd></div><div><dt>DEPs e CE</dt><dd><span class="ph" data-d="touro3_deps">[top 00%, 00 cm]</span></dd></div><div><dt>Andrológico</dt><dd><span class="ph" data-d="touro3_andro">[apto, mês/ano]</span></dd></div><div><dt>Preço</dt><dd><span class="ph" data-d="touro3_preco">[R$ 00.000]</span></dd></div></dl><a class="btn b4 wa" href="#pedido" data-int="Touros" data-obs="Touro em destaque 3" target="_blank" rel="noopener">Perguntar no WhatsApp</a></li></ul><div class="cb tb" id="tb" aria-hidden="true"><i></i></div></div>
+ <dl class="cond"><div><dt>Pagamento</dt><dd><span class="ph" data-d="pagamento">[à vista ou prazo]</span></dd></div><div><dt>Compra mínima</dt><dd><span class="ph" data-d="minimo">[00 animais]</span></dd></div><div><dt>Preço por volume</dt><dd><span class="ph" data-d="volume">[condição a partir de 00]</span></dd></div><div><dt>Frete</dt><dd><span class="ph" data-d="frete">[quem contrata e paga]</span></dd></div></dl>
+ <p class="lk"><a href="#documentos">Veja os documentos que acompanham cada animal</a></p>
+</div></section>
+
+<section class="sec" id="criacao"><div class="w">
+ <h2 class="sp">Do bezerro ao boi pronto, na mesma fazenda</h2>
+ <p class="mut org">Origem do gado à venda: <span class="ph" data-d="origem">[nascido na fazenda ou comprado]</span></p>
+ <div class="fases" id="fases"><div class="pin"><div class="trio" aria-hidden="true"><span>Cria</span><span>Recria</span><span>Engorda</span></div>
+ <article class="etapa" style="--n:0"><div class="big">Cria</div><div class="tx"><p>Matrizes e bezerros juntos no pasto, do nascimento até a desmama. <span class="ph" data-d="cria_peso">[desmama: 000 kg aos 0 meses]</span></p><a class="btn b1" href="#pedido" data-int="Fêmeas">Consultar fêmeas</a></div><div class="duo"><div class="m"><img src="assets/bezerros.jpg" alt="Vacas e bezerros reunidos no pasto" loading="lazy"></div><div class="m s2"><video data-src="assets/matriz.mp4" poster="assets/matriz.jpg" muted loop playsinline aria-hidden="true"></video></div></div></article>
+ <article class="etapa" style="--n:1"><div class="big">Recria</div><div class="tx"><p>Futuros reprodutores criados a campo. <span class="ph" data-d="recria_peso">[suplemento, 000 kg e andrológico aos 00 meses]</span></p><a class="btn b1" href="#pedido" data-int="Touros">Consultar touros</a></div><div class="duo"><div class="m"><video data-src="assets/pasto.mp4" poster="assets/pasto.jpg" muted loop playsinline aria-hidden="true"></video></div><div class="m s2"><img src="assets/mangueiro.jpg" alt="Lote de animais jovens no mangueiro" loading="lazy"></div></div></article>
+ <article class="etapa" style="--n:2"><div class="big">Engorda</div><div class="tx"><p>Alimentação no cocho até o peso e o acabamento de carcaça. <span class="ph" data-d="engorda_peso">[saída: 000 kg aos 00 meses]</span></p><a class="btn b1" href="#pedido" data-int="Machos">Consultar machos</a></div><div class="duo"><div class="m"><video data-src="assets/cocho.mp4" poster="assets/cocho.jpg" muted loop playsinline aria-hidden="true"></video></div><div class="m s2"><video data-src="assets/lote.mp4" poster="assets/lote.jpg" muted loop playsinline aria-hidden="true"></video></div></div></article>
+ </div></div></div></section>
+
+<section class="sec marca"><div class="w">
+ <h2 class="sp">A marca da Fazenda São Leopoldo Mandic</h2><i class="tk" aria-hidden="true"></i>
+ <div class="mg" id="mg"><div class="m l"><img src="assets/bolso.jpg" alt="Bolso de camisa jeans com o brasão da fazenda bordado" loading="lazy"></div><div class="m c"><img src="assets/marca.jpg" alt="Marca FSLM 50 na pelagem de um animal" loading="lazy"></div><div class="m r"><img src="assets/placa.jpg" alt="Placa esmaltada com o brasão da Fazenda São Leopoldo Mandic" loading="lazy"></div></div>
+ <p class="leg"><b>FSLM é a marca no gado.</b> O número ao lado indica <span class="ph" data-d="marca_numero">[o que identifica]</span>. Confira marca e registro no embarque.</p>
+ <figure class="dep"><blockquote><span class="ph" data-d="cliente_frase">[Frase de um cliente, com autorização]</span></blockquote><figcaption><b><span class="ph" data-d="cliente_nome">[Nome, fazenda e cidade]</span></b><span>Comprou <span class="ph" data-d="cliente_compra">[00 touros em 0000]</span></span><span>Resultado <span class="ph" data-d="cliente_resultado">[00% de prenhez em 000 vacas]</span></span></figcaption></figure>
+</div></section>
+
+<section class="dark jor" id="comprar"><div class="js1" id="jor"><div class="jb"><video data-src="assets/conversa.mp4" poster="assets/conversa.jpg" muted loop playsinline aria-hidden="true"></video></div><div class="w">
+ <h2 class="sp">Como comprar</h2>
+ <div class="tri"><i class="fio" id="tl" aria-hidden="true"></i><ol class="steps" id="st"><li><b class="nn">1</b><div><h3>Conte o que procura</h3><p>Diga a categoria, a quantidade e a sua cidade.</p></div></li>
+ <li><b class="nn">2</b><div><h3>Receba o retorno da equipe</h3><p>Peça os animais disponíveis, o preço, os documentos e as condições de pagamento.</p></div></li>
+ <li><b class="nn">3</b><div><h3>Visite e escolha</h3><p>Veja o gado de perto antes de decidir. <span class="ph" data-d="visitas">[dias e horários]</span> Reserva: <span class="ph" data-d="reserva">[00 dias, com ou sem sinal]</span></p></div></li>
+ <li><b class="nn">4</b><div><h3>Combine o embarque</h3><p>Guia, exames e nota conferidos antes de carregar. <span class="ph" data-d="prazo_embarque">[pronto em 00 dias]</span></p></div></li></ol></div>
+ <a class="btn b2" href="#pedido">Falar com a fazenda</a></div></div></section>
+
+<section class="w sec" id="localizacao"><div class="loc">
+ <div class="t"><h2 class="sp">Em Descalvado, no km 123 da SP-215</h2>
+ <p class="mut">No km 123, siga as placas da fazenda por 7 km de estrada de terra. Caminhão: <span class="ph" data-d="acesso_caminhao">[até onde a carreta chega]</span></p>
+ <div class="row"><a class="btn b1" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Fazenda+S%C3%A3o+Leopoldo+Mandic+Descalvado+SP">Ver no mapa</a><a class="btn b4" href="#pedido" data-int="Visita à fazenda">Agendar visita</a></div></div>
+ <div class="map" id="mapa"><svg id="msv" viewBox="0 0 720 460" role="img" aria-label="Esquema de acesso: a SP-215 liga São Carlos a Porto Ferreira e passa por Descalvado. No km 123 começa a estrada de terra de 7 km até a fazenda.">
+ <mask id="mk" maskUnits="userSpaceOnUse" x="0" y="0" width="720" height="460"><path id="ter" pathLength="1" d="M296 233C318 190 300 150 352 112" stroke="#fff" stroke-width="22" fill="none"/></mask><g fill="none" stroke-linecap="round"><path d="M70 40C96 130 92 250 60 420" stroke="#c4cad8" stroke-width="9"/><path d="M650 40C628 150 634 290 668 420" stroke="#c4cad8" stroke-width="9"/><path id="rod" pathLength="1" d="M86 200C200 170 300 262 410 262S560 300 637 270" stroke="#091530" stroke-width="7"/><path mask="url(#mk)" d="M296 233C318 190 300 150 352 112" stroke="#C9A052" stroke-width="5" stroke-dasharray="2 11"/></g>
+ <g fill="#fff" stroke="#091530" stroke-width="4"><circle cx="87" cy="200" r="9"/><circle cx="637" cy="270" r="9"/><circle cx="470" cy="268" r="7"/><circle cx="296" cy="233" r="7"/></g>
+ <g id="faz"><image href="assets/brasao-fslm.svg" x="330" y="40" width="58" height="64"/>
+ <text x="400" y="68">Fazenda São</text><text x="400" y="97">Leopoldo Mandic</text></g>
+ <text x="106" y="172">São Carlos</text><text id="lpf" x="620" y="318" text-anchor="end">Porto Ferreira</text><text x="470" y="244" text-anchor="middle">Descalvado</text>
+ <text x="296" y="272" text-anchor="middle">km 123</text><text class="s" x="346" y="184">7 km de terra</text>
+ <text class="s" x="186" y="244" text-anchor="middle">SP-215</text><text class="s" x="84" y="412">Washington Luís</text><text class="s" x="646" y="412" text-anchor="end">Anhanguera</text></svg><p>Esquema ilustrativo, sem escala.</p></div>
+</div></section>
+
+<section class="w sb"><div class="faq"><div class="docs" id="documentos"><h2 class="sp">O que acompanha cada animal</h2><dl>
+ <div><dt>Guia de trânsito (GTA)</dt><dd><span class="ph" data-d="doc_gta">[quem emite]</span></dd></div>
+ <div><dt>Nota fiscal</dt><dd><span class="ph" data-d="doc_nota">[emitente]</span></dd></div>
+ <div><dt>Brucelose e tuberculose</dt><dd><span class="ph" data-d="doc_testes">[validade]</span></dd></div>
+ <div><dt>Vacinas</dt><dd><span class="ph" data-d="doc_vacinas">[quais]</span></dd></div>
+ <div><dt>Registro</dt><dd><span class="ph" data-d="doc_registro">[em todo touro?]</span></dd></div>
+ <div><dt>Cópias por e-mail</dt><dd><span class="ph" data-d="doc_copias">[00 dias antes]</span></dd></div></dl></div>
+ <div class="pg"><h2 class="sp">Perguntas frequentes</h2><i class="tk" aria-hidden="true"></i>
+ <details open><summary>E se o touro não cobrir?</summary><p><span class="ph" data-d="garantia_texto">[Condição de troca ou devolução, prazo para avisar e o que a fazenda não cobre]</span></p></details>
+ <details><summary>O que a lei exige para transportar?</summary><p>Todo animal viaja com a Guia de Trânsito Animal (GTA). Em São Paulo, a guia para reprodução depende, em regra, de testes negativos de brucelose e tuberculose (Resolução SAA 78/2021). Mato Grosso do Sul e outros estados: <span class="ph" data-d="outros_estados">[se vende e o que exige]</span></p></details>
+ <details><summary>E se faltar documento no embarque?</summary><p><span class="ph" data-d="falta_documento">[Quem resolve, em que prazo e quem paga a espera do caminhão]</span></p></details>
+ <details><summary>Posso visitar antes de comprar?</summary><p>Sim. Marque a visita no formulário, no WhatsApp ou por telefone. Quem recebe: <span class="ph" data-d="visita_quem">[nome e função]</span>. Seu veterinário pode examinar o touro: <span class="ph" data-d="visita_vet">[sim ou não]</span></p></details>
+ <details><summary>Recebo uma proposta por escrito?</summary><p>Sim, <span class="ph" data-d="proposta_prazo">[em até 00 dias, com validade de 00 dias]</span>. Marque a opção no formulário e informe seu e-mail.</p></details>
+</div></div></section>
+
+<section class="dark sec" id="contato"><div class="w ct">
+ <div class="ch"><h2 class="sp">Fale com a fazenda</h2><p>Mande um texto ou áudio no WhatsApp, ligue ou peça uma proposta por escrito.</p>
+  <div class="row cz"><a class="btn b2 wa" id="waz" href="#pedido" target="_blank" rel="noopener"><svg class="zi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a><a class="btn b3 tel lig" href="tel:+551935667313">Ligar para&nbsp;<b>(19) 3566-7313</b></a></div>
+  <div class="resp"><div class="rf"><span class="ph" data-d="responsavel_foto">[Foto]</span></div><div><b><span class="ph" data-d="responsavel_nome">[Nome e função de quem atende]</span></b><span><span class="ph" data-d="horario">[seg. a sex., 00h às 00h]</span></span><span><span class="ph" data-d="prazo">[responde em até 00 horas]</span></span></div></div></div>
+ <div class="cf" id="pedido"><form id="fm" novalidate>
+  <div class="fpb" id="fpb"><i></i><span id="fpt">Faltam 3 respostas</span></div>
+  <fieldset id="fi" aria-describedby="int-e"><legend>O que você procura? <small>Marque uma ou mais</small></legend><div class="chips" id="chs"><label><input type="checkbox" name="int" value="Touros"><span>Touros</span></label><label><input type="checkbox" name="int" value="Machos"><span>Machos</span></label><label><input type="checkbox" name="int" value="Fêmeas"><span>Fêmeas</span></label><label><input type="checkbox" name="int" value="Visita à fazenda"><span>Visita à fazenda</span></label><label><input type="checkbox" name="int" value="Proposta por escrito"><span>Proposta por escrito</span></label></div><p class="er" id="int-e"></p></fieldset>
+  <div class="f2 t"><div class="fd"><label class="f" for="nome">Seu nome</label><input id="nome" autocomplete="name" required><p class="er" id="nome-e"></p></div>
+  <div class="fd"><label class="f" for="fone">Telefone com DDD</label><input id="fone" type="tel" inputmode="tel" autocomplete="tel" required><p class="er" id="fone-e"></p></div></div>
+  <div class="f2"><div class="fd"><label class="f" for="cid">Cidade e estado <small>(opcional)</small></label><input id="cid"></div>
+  <div class="fd"><label class="f" for="qtd">Quantos de cada? <small>(opcional)</small></label><input id="qtd" placeholder="Ex.: 2 touros"></div></div>
+  <div class="fd" id="mlb" hidden><label class="f" for="eml">E-mail para receber a proposta</label><input id="eml" type="email" autocomplete="email"><p class="er" id="eml-e"></p></div>
+  <details class="mais" id="mais"><summary>Acrescentar observações <small>(opcional)</small></summary>
+  <div class="fd"><label class="f" for="msg">Observações</label><textarea id="msg" rows="2" placeholder="Ex.: idade, registro, exames, transporte, prazo"></textarea></div></details>
+  <button class="btn b1" type="submit">Conferir mensagem</button>
+  <p class="lg">Na próxima tela, você confere o texto e escolhe como enviar. O site não guarda seus dados.</p></form>
+ <div class="ok" id="ok" hidden tabindex="-1"><h3>Sua mensagem está pronta</h3><p>Falta só enviar. Escolha como prefere falar com a fazenda.</p><pre id="tx"></pre><div class="row" id="ac"></div><p id="cpm" role="status"></p><p><button class="btn b4" id="vt" type="button">Editar os dados</button></p></div></div>
+ <div class="dir"><a class="wa" href="#pedido" target="_blank" rel="noopener"><span>WhatsApp</span><b class="wn">(19) 90000-0000</b></a><a class="tel" href="tel:+551935667313"><span>Telefone</span><b>(19) 3566-7313</b></a><a class="eml" href="mailto:fazenda@fslmandic.com.br"><span>E-mail</span><b>fazenda@fslmandic.com.br</b></a><a href="https://www.instagram.com/fazenda.slmandic/" target="_blank" rel="noopener"><span>Instagram</span><b>@fazenda.slmandic</b></a><div class="l"><span>Endereço</span>SP-215, km 123, Descalvado, SP</div>
+ <div class="m"><img src="assets/olhar.jpg" alt="Animal de pelagem branca olhando para a câmera" loading="lazy"></div></div>
+</div></section>
+</main>
+
+<footer><div class="w"><div class="fg">
+ <div><img src="assets/logo-fslm.svg" alt="Logo FSLM"></div>
+ <div class="fz"><h3>Fazenda</h3><a href="#fazenda">A fazenda</a><a href="#criacao">Criação</a><a href="#localizacao">Localização</a></div>
+ <div><h3>Comprar</h3><a href="#venda">Animais à venda</a><a href="#pedido" data-int="Visita à fazenda">Agendar visita</a><a href="#pedido">Falar com a fazenda</a></div>
+ <div><h3>Contato</h3><a class="tel" href="tel:+551935667313"><b style="font-weight:400">(19) 3566-7313</b></a><a class="eml" href="mailto:fazenda@fslmandic.com.br"><b style="font-weight:400">fazenda@fslmandic.com.br</b></a><a href="https://www.instagram.com/fazenda.slmandic/" target="_blank" rel="noopener">Instagram</a></div></div>
+ <p class="cp">© <span id="yr">2026</span> Fazenda São Leopoldo Mandic. Rodovia Dr. Paulo Lauro (SP-215), km 123, CEP 13690-000, Descalvado, SP. <span class="ph" data-d="razao_social">[Razão social, CNPJ e inscrição estadual]</span></p></div>
+ <div class="wm" id="wm" aria-hidden="true"><span>S</span><span>ã</span><span>o</span><span> </span><span>L</span><span>e</span><span>o</span><span>p</span><span>o</span><span>l</span><span>d</span><span>o</span><span> </span><span>M</span><span>a</span><span>n</span><span>d</span><span>i</span><span>c</span></div>
+</footer>
+<div class="bar off" id="bar"><a class="btn b4 tel" href="tel:+551935667313">Ligar</a><a class="btn b1 wa" href="#pedido" target="_blank" rel="noopener"><svg class="zi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a></div><div id="av" role="status"></div>
+
+<script>
+{
+/* ===== CONTATOS: altere somente aqui =====
+   whatsapp: só números com 55 e DDD. O número abaixo é FICTÍCIO: troque e mude ficticio para false. */
+const C={whatsapp:"5519900000000",ficticio:true,telefone:"(19) 3566-7313",email:"fazenda@fslmandic.com.br"};
+/* ===== DADOS DA FAZENDA: preencha entre as aspas. Vazio = continua como campo tracejado =====
+   Nas fotos, informe o arquivo, pasta e nome, ex.: "assets" + barra + "touro1.jpg". */
+const DADOS={
+ nelore_desde:""            ,/* ano */
+ rebanho:""                 ,/* 000 matrizes */
+ touros_ano:""              ,/* 00 touros por ano */
+ responsavel_gado:""        ,/* nome e função */
+ video_lote:""              ,/* categoria, 00 cabeças, 000 kg */
+ atualizado:""              ,/* mês/ano */
+ touros_exames:""           ,/* resultado e data */
+ touros_registro:""         ,/* associação e programa */
+ touros_vacas:""            ,/* 00 na estação */
+ garantia:""                ,/* troca: prazo e condição */
+ touros_qtd:""              ,/* 00 touros */
+ touros_preco:""            ,/* R$ 00.000 por cabeça */
+ machos_tipo:""             ,/* garrote, boi */
+ femeas_tipo:""             ,/* novilha, vaca */
+ machos_peso:""             ,/* 00 m, 000 kg */
+ femeas_peso:""             ,/* 00 m, 000 kg */
+ machos_situacao:""         ,/* a pasto */
+ femeas_situacao:""         ,/* prenhe */
+ machos_exames:""           ,/* data */
+ femeas_exames:""           ,/* data */
+ machos_qtd:""              ,/* 000 */
+ femeas_qtd:""              ,/* 000 */
+ machos_preco:""            ,/* R$ 000/@ */
+ femeas_preco:""            ,/* R$ 0.000/cab. */
+ touro1_foto:""             ,/* Foto ou vídeo do touro 1: inteiro, de lado */
+ touro1_nome:""             ,/* Nome e registro */
+ touro1_situacao:""         ,/* disponível */
+ touro1_pais:""             ,/* nomes */
+ touro1_peso:""             ,/* 00 meses, 000 kg */
+ touro1_deps:""             ,/* top 00%, 00 cm */
+ touro1_andro:""            ,/* apto, mês/ano */
+ touro1_preco:""            ,/* R$ 00.000 */
+ touro2_foto:""             ,/* Foto ou vídeo do touro 2: inteiro, de lado */
+ touro2_nome:""             ,/* Nome e registro */
+ touro2_situacao:""         ,/* disponível */
+ touro2_pais:""             ,/* nomes */
+ touro2_peso:""             ,/* 00 meses, 000 kg */
+ touro2_deps:""             ,/* top 00%, 00 cm */
+ touro2_andro:""            ,/* apto, mês/ano */
+ touro2_preco:""            ,/* R$ 00.000 */
+ touro3_foto:""             ,/* Foto ou vídeo do touro 3: inteiro, de lado */
+ touro3_nome:""             ,/* Nome e registro */
+ touro3_situacao:""         ,/* disponível */
+ touro3_pais:""             ,/* nomes */
+ touro3_peso:""             ,/* 00 meses, 000 kg */
+ touro3_deps:""             ,/* top 00%, 00 cm */
+ touro3_andro:""            ,/* apto, mês/ano */
+ touro3_preco:""            ,/* R$ 00.000 */
+ pagamento:""               ,/* à vista ou prazo */
+ minimo:""                  ,/* 00 animais */
+ volume:""                  ,/* condição a partir de 00 */
+ frete:""                   ,/* quem contrata e paga */
+ origem:""                  ,/* nascido na fazenda ou comprado */
+ cria_peso:""               ,/* desmama: 000 kg aos 0 meses */
+ recria_peso:""             ,/* suplemento, 000 kg e andrológico aos 00 meses */
+ engorda_peso:""            ,/* saída: 000 kg aos 00 meses */
+ marca_numero:""            ,/* o que identifica */
+ cliente_frase:""           ,/* Frase de um cliente, com autorização */
+ cliente_nome:""            ,/* Nome, fazenda e cidade */
+ cliente_compra:""          ,/* 00 touros em 0000 */
+ cliente_resultado:""       ,/* 00% de prenhez em 000 vacas */
+ visitas:""                 ,/* dias e horários */
+ reserva:""                 ,/* 00 dias, com ou sem sinal */
+ prazo_embarque:""          ,/* pronto em 00 dias */
+ acesso_caminhao:""         ,/* até onde a carreta chega */
+ doc_gta:""                 ,/* quem emite */
+ doc_nota:""                ,/* emitente */
+ doc_testes:""              ,/* validade */
+ doc_vacinas:""             ,/* quais */
+ doc_registro:""            ,/* em todo touro? */
+ doc_copias:""              ,/* 00 dias antes */
+ garantia_texto:""          ,/* Condição de troca ou devolução, prazo para avisar e o que a fazenda não cobre */
+ outros_estados:""          ,/* se vende e o que exige */
+ falta_documento:""         ,/* Quem resolve, em que prazo e quem paga a espera do caminhão */
+ visita_quem:""             ,/* nome e função */
+ visita_vet:""              ,/* sim ou não */
+ proposta_prazo:""          ,/* em até 00 dias, com validade de 00 dias */
+ responsavel_foto:""        ,/* Foto */
+ responsavel_nome:""        ,/* Nome e função de quem atende */
+ horario:""                 ,/* seg. a sex., 00h às 00h */
+ prazo:""                   ,/* responde em até 00 horas */
+ razao_social:""            /* Razão social, CNPJ e inscrição estadual */
+};
+
+const $=i=>document.getElementById(i),all=(s,r=document)=>[...r.querySelectorAll(s)],one=s=>document.querySelector(s),root=document.documentElement;
+root.classList.add('js');
+$('yr').textContent=Math.max(2026,new Date().getFullYear());
+const tel='tel:+55'+C.telefone.replace(/\D/g,''),mail='mailto:'+C.email;
+all('.tel').forEach(a=>{a.href=tel;const b=a.querySelector('b');if(b)b.textContent=C.telefone});
+all('.eml').forEach(a=>{a.href=mail;const b=a.querySelector('b');if(b)b.textContent=C.email});
+all('[data-d]').forEach(e=>{const v=DADOS[e.dataset.d];if(!v)return;if(/_foto$/.test(e.dataset.d)){const i=new Image();i.src=v;i.alt=e.textContent.replace(/[\[\]]/g,'');e.parentNode.replaceChildren(i)}else{e.textContent=v;e.classList.remove('ph')}});
+const av=$('av');let at=0;const aviso=t=>{av.textContent=t;av.classList.add('on');clearTimeout(at);at=setTimeout(()=>av.classList.remove('on'),4200)};
+const zap=(a,t)=>{t=t||(a.dataset.obs?'Olá! Tenho interesse no '+a.dataset.obs.toLowerCase()+' do site.':'');a.href='https://wa.me/'+C.whatsapp+(t?'?text='+encodeURIComponent(t):'');if(C.ficticio)a.addEventListener('click',e=>{e.preventDefault();aviso('WhatsApp fictício nesta prévia. O botão funciona quando o número real for informado.')})};
+all('.wa').forEach(a=>{if(!C.whatsapp)return a.hidden=true;zap(a)});all('.wn').forEach(b=>{b.textContent=C.whatsapp.replace(/^55(\d\d)(\d{5})(\d{4})$/,'($1) $2-$3');if(C.ficticio)b.classList.add('ph')});
+
+/* menu */
+const hd=$('hd'),mt=$('mt'),menu=o=>{hd.classList.toggle('open',o);mt.setAttribute('aria-expanded',o);mt.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')};
+mt.onclick=()=>menu(!hd.classList.contains('open'));
+all('header a').forEach(a=>a.addEventListener('click',()=>menu(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+document.addEventListener('pointerdown',e=>{if(!hd.contains(e.target))menu(false)});
+let ly=scrollY,up=0;
+const topo=()=>{const y=scrollY,d=y-ly;ly=y;up=d<0?up-d:0;if(y<innerHeight*.35)hd.classList.remove('min');else if(d>0)hd.classList.add('min');else if(up>70)hd.classList.remove('min')};
+hd.addEventListener('focusin',()=>hd.classList.remove('min'));
+
+/* vídeos: carregam e tocam apenas quando visíveis */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,mob=matchMedia('(max-width:680px)').matches;
+const rede=navigator.connection||{};
+let stop=calm||!!rede.saveData||/2g/.test(rede.effectiveType||''); /* rede lenta ou economia de dados: só fotos */
+const MD=window.MD||(window.MD={}),url=s=>s&&s[0]==='@'?MD[s.slice(1)]:s,vis=new Set();
+const load=v=>{if(!v.getAttribute('src')){const u=url(mob&&v.dataset.srcM||v.dataset.src);if(u)v.src=u}return v.getAttribute('src')};
+const play=v=>{if(!load(v))return;v.muted=true;if('scrub'in v.dataset){if(!v.dataset.ok){v.dataset.ok=1;v.play().then(()=>v.pause()).catch(()=>{})}}else v.play().catch(()=>{})};
+const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){vis.add(v);if(!stop)play(v)}else{vis.delete(v);v.pause()}}),{rootMargin:'300px'});
+all('video').forEach(v=>{if(mob&&v.dataset.posterM)v.poster=url(v.dataset.posterM)||v.poster;vo.observe(v)});
+window.midia=n=>{all(`[data-i="@${n}"]`).forEach(i=>i.src=MD[n]);all(`[data-p="@${n}"]`).forEach(v=>{if(!(mob&&v.dataset.posterM))v.poster=MD[n]});all(`[data-poster-m="@${n}"]`).forEach(v=>{if(mob)v.poster=MD[n]});if(!stop)vis.forEach(play)};
+const ic=()=>{const t=stop?'Reproduzir vídeos':'Pausar vídeos';for(const b of[$('pp'),$('pp2')]){b.setAttribute('aria-label',t);b.querySelector('path').setAttribute('d',stop?'M3 1l10 6-10 6z':'M2 1h3.5v12H2zM8.5 1H12v12H8.5z')}$('pp3').textContent=t};
+for(const i of['pp','pp2','pp3'])$(i).onclick=()=>{stop=!stop;vis.forEach(v=>stop?v.pause():play(v));ic()};ic();
+
+/* títulos entram linha por linha; depois o texto original volta ao lugar */
+const linhas=h=>{const t=h.textContent;h.textContent='';const w=t.split(' ').map(x=>{const s=document.createElement('span');s.textContent=x;h.append(s,' ');return s});
+ const g=[];let y=null;w.forEach(s=>{if(y===null||Math.abs(s.offsetTop-y)>6){g.push([]);y=s.offsetTop}g.at(-1).push(s.textContent)});
+ h.replaceChildren(...g.flatMap((l,i)=>{const a=document.createElement('span'),b=document.createElement('span');a.className='ln';b.style.setProperty('--i',i);b.textContent=l.join(' ');a.append(b);return[a,' ']}));
+ h.offsetWidth;requestAnimationFrame(()=>h.classList.add('in'));setTimeout(()=>{h.textContent=t},1700)};
+if(!calm){const lo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){lo.unobserve(e.target);linhas(e.target)}}),{rootMargin:'0px 0px -7% 0px'});all('.sp').forEach(h=>lo.observe(h))}
+
+/* ===== movimento ligado à rolagem (desligado para quem pede menos movimento) ===== */
+if(!calm){
+ root.classList.add('mv');
+ const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),es=x=>x*x*(3-2*x),out=x=>1-(1-x)**3,mix=(a,b,t)=>a+(b-a)*t;
+ const fino=matchMedia('(hover:hover) and (pointer:fine)').matches,set=(e,p,v)=>e.style.setProperty(p,v);
+ let H=innerHeight,W=innerWidth,D=1,pin=false,S=scrollY,last=0,run=false;
+ const L=[],reg=(e,f)=>L.push({e,f,t:0,h:1,on:true});
+ /* d = quanto o topo do bloco já passou do topo da tela; entra(d,a,b) = avanço do bloco entre duas alturas da tela */
+ const entra=(d,a,b)=>cl((a*H+d)/((a-b)*H));
+
+ /* texto que acende palavra por palavra */
+ const fala=[];(function sw(n){[...n.childNodes].forEach(c=>{if(c.nodeType!==3)return sw(c);const d=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim())return d.append(w);const e=document.createElement('span');e.textContent=w;fala.push(e);d.append(e)});c.replaceWith(d)})})($('fala'));
+
+ /* abertura: o título sobe e o painel recua */
+ const hero=$('hero'),hv=one('.hero video'),hl=all('.hl'),hb=one('.hb');
+ reg($('topo'),d=>{const q=cl(d/H),s=es(q),x=W>680?12:6;if(q>=1){if(!hv.paused)hv.pause();return}if(hv.paused&&!stop)play(hv);
+  hv.style.transform=`scale(${1.08-.08*s+.1*q})`;hl.forEach((l,i)=>{l.style.transform=`translate3d(0,${-q*7}vh,0)`;l.style.opacity=1-cl((q-.3)/.4)});
+  hb.style.opacity=1-cl((q-.12)/.4);hb.style.transform=`translateY(${-q*60}px)`;if(H>=600)hero.style.transform=`scale(${1-.05*s})`});
+
+ /* a fazenda: números que rolam, foto que se abre e se aproxima da mata */
+ const ft=$('ft'),fi=ft.firstElementChild,rl=all('#rol li'),sg=all('#seg i');
+ reg($('fx'),(d,h)=>{const e=entra(d,.92,.12),n=entra(d,.8,.22)*(fala.length+5);fala.forEach((w,i)=>w.style.opacity=cl(.55+(n-i)*.2,.55,1));
+  if(pin){const t=cl(d/(h-H)),a=es(cl((t-.24)/.18)),b=es(cl((t-.62)/.18)),k=es(e),pos=[a,1-a+b,1-b];
+   ft.style.clipPath=`inset(${(1-k)*42}% ${(1-k)*30}% ${(1-k)*18}% ${(1-k)*30}% round 14px)`;
+   fi.style.transform=`scale(${mix(1.3,1.02,k)+a*.3-b*.24}) translateY(${(a-b)*7}%)`;
+   rl.forEach((l,i)=>{const y=i===0?-a*112:i===1?(a<1?(1-a)*112:-b*112):(1-b)*112;l.style.transform=`translate3d(0,${y}%,0)`});
+   [t/.33,(t-.33)/.38,(t-.71)/.29].forEach((p,i)=>set(sg[i],'--p',cl(p)))}
+  else{const k=es(entra(d+ (ft.offsetTop-0),1,.42));ft.style.clipPath=`inset(${(1-k)*22}% ${(1-k)*14}% round 14px)`;fi.style.transform=`scale(${1.3-.24*k})`;rl.forEach(l=>l.style.transform='')}});
+
+ /* a tropa anda com a rolagem; o painel branco sobe por cima, sem corte */
+ const cbar=$('cb');let cp=0;const tr=$('tropa'),cs=$('cs'),cf=one('.cs .f'),c1=all('.c1 span'),c1p=one('.c1'),c2=one('.c2 span'),c2p=one('.c2');
+ reg($('cine'),(d,h)=>{const M=W<=680,P=cs.offsetHeight,e=es(entra(d,.96,M?.3:.04)),cob=cl((d-(h-2*P))/P);
+  cf.style.visibility=cob>=1?'hidden':'visible';set(cf,'--cx',(1-e)*(M?14:24)+'%');set(cf,'--cy',(1-e)*22+'%');cf.style.transform=`scale(${1.12-.12*e+cob*.06})`;
+  const p=cl((d+.8*H)/(.8*H+h-1.4*P));if(!stop&&tr.readyState>1&&!tr.seeking&&tr.duration){const c=p*(tr.duration-.05);if(Math.abs(c-tr.currentTime)>.016)tr.currentTime=c}
+  const a=entra(d,.62,.05),s=cl(d/(H*.32));c1.forEach((l,i)=>l.style.transform=`translate3d(0,${(1-out(a))*50-es(s)*50}px,0)`);c1p.style.opacity=cl(a*2.4-.4)*(1-cl((s-.35)/.5));
+  const b=M?cl((d+H*.42)/(H*.3)):cl((d-H*.2)/(H*.26));c2.style.transform=`translate3d(0,${(1-out(b))*60-cob*90}px,0)`;c2p.style.opacity=b*(1-cl((cob-.35)/.35));cp=cl((d+.1*H)/(h-2*P+.1*H));set(cbar,'--p',cp)});
+
+ /* etapas: imagens que se abrem como persianas */
+ const fas=$('fases'),et=all('.etapa').map(e=>({e,x:e.querySelector('.tx'),m:all('.m',e)})),tri=all('.trio span');
+ reg(fas,(d,h)=>{if(pin){const t=cl(d/(h-H))*3,k=[entra(d,.8,.06),cl((t-.72)/.56),cl((t-1.72)/.56),0];
+   et.forEach(({x,m},i)=>{const a=es(cl(k[i]*2-1)),n=i<2?es(cl(k[i+1]*2)):0,o=a*(1-n);x.style.opacity=o;x.style.pointerEvents=o>.5?'auto':'none';x.style.transform=`translateY(${(1-a)*26-n*26}px)`;
+    m.forEach((f,j)=>{const w=es(cl(k[i]*1.18-j*.18)),g=i<2&&es(cl(k[i+1]*1.18-j*.18))>=1;f.style.clipPath=j?`inset(0 0 ${(1-w)*100}% 0 round 14px)`:`inset(${(1-w)*100}% 0 0 0 round 14px)`;f.style.visibility=g||w<=0?'hidden':'visible';f.firstElementChild.style.transform=`translateY(${(j?-1:1)*(1-w)*11}%) scale(${1.16-w*.1})`});
+    set(tri[i],'--o',o);set(tri[i],'--p',cl(t-i))})}
+  else if(W<=680){const c=(h-et.length*12)/et.length+12;et.forEach(({e},i)=>{const p=i<2?es(cl((d-c*i+70)/c)):0;e.style.transform=`scale(${1-p*.06})`;e.style.filter=p?`brightness(${1-p*.35})`:'';set(e,'--p',cl((d+H*.45-c*i)/c))})}});
+ fas.addEventListener('focusin',e=>{if(!pin)return;const i=et.findIndex(x=>x.e.contains(e.target)),f=L.find(x=>x.e===fas);if(i>=0&&et[i].x.style.pointerEvents!=='auto')scrollTo({top:f.t+(f.h-H)*(i+.5)/3,behavior:'instant'})});
+
+ /* marca: começa fechada no FSLM e abre; as laterais saem de trás */
+ const mg=$('mg'),[ml,mc,mr]=mg.children;
+ reg(mg,d=>{const k=es(entra(d,.82,W>680?.2:.3)),j=es(cl(k*1.4-.4)),M=W<=680;mc.style.clipPath=`inset(${(1-k)*30}% ${(1-k)*27}% ${(1-k)*34}% ${(1-k)*20}% round 14px)`;mc.firstElementChild.style.transform=`scale(${1.12-.12*k})`;
+  [ml,mr].forEach((s,i)=>{const z=i?-1:1;s.style.transform=M?`translate3d(${z*(1-j)*40}%,${(1-j)*-70}%,0)`:`translate3d(${z*(1-j)*108}%,${(1-j)*(i?-9:9)}%,0)`;s.style.opacity=cl(j*3)})});
+
+ /* fotos que se abrem de leve e deslizam dentro da moldura */
+ all('.cv').forEach(m=>reg(m,(d,h)=>{const k=es(entra(d,1,.45)),f=m.firstElementChild;m.style.clipPath=`inset(${(1-k)*20}% ${(1-k)*9}% 0 round 14px)`;f.style.transform=`translateY(${(cl((h/2-d)/H,-.2,1.2)-.5)*-9}%) scale(${1.24-k*.1})`}));
+
+ /* passos acendem em sequência */
+ const li=all('#st li'),jr=$('comprar'),st=$('st'),tl=$('tl');
+ reg(jr,(d,h)=>{const s=st.offsetTop+tl.parentNode.offsetTop,v=pin?cl((d+H*.12)/(h-H+H*.02)):cl((d-s+H*.6)/(st.offsetHeight*.95));set(tl,'--p',v);li.forEach((e,i)=>e.classList.toggle('hit',v>=i/4+.015))});
+
+ /* mapa: um ponto percorre a rota até a fazenda */
+ const rod=$('rod'),ter=$('ter'),faz=$('faz'),RL=rod.getTotalLength(),TL=ter.getTotalLength();let kf=0,mn=1e9;
+ for(let i=0;i<=200;i++){const p=rod.getPointAtLength(RL*i/200),q=Math.hypot(p.x-296,p.y-233);if(q<mn){mn=q;kf=i/200}}
+ rod.style.strokeDasharray=ter.style.strokeDasharray='1 1';
+ reg($('mapa'),d=>{const m=entra(d,.78,.14),r=cl(m/.5),t=es(cl((m-.5)/.4)),p=t>0?ter.getPointAtLength(TL*t):rod.getPointAtLength(RL*kf*es(r));rod.style.strokeDashoffset=1-cl(m/.62);ter.style.strokeDashoffset=1-t;const f=cl((m-.82)/.16);faz.style.opacity=.25+f*.75;faz.style.transform=`translateY(${(1-out(f))*10}px)`});
+
+ /* assinatura final sobe letra por letra */
+ const wm=$('wm'),wl=[...wm.children];reg(wm,(d,h)=>{const p=cl((H+d)/h);wl.forEach((l,i)=>l.style.transform=`translateY(${(1-out(cl(p*2-i/wl.length)))*105}%)`)});
+
+ /* touros em destaque: os cartões sobem em sequência */
+ const tcs=$('tcs'),tc=all('.tc'),tb=$('tb');reg(tcs,d=>{const k=es(entra(d,1,.5));tc.forEach((c,i)=>{const q=W>680?es(cl(k*1.4-i*.2)):1;c.style.transform=q<1?`translateY(${(1-q)*56}px)`:'';c.style.opacity=q})});
+ const tbp=()=>set(tb,'--p',(tcs.scrollLeft+tcs.clientWidth)/tcs.scrollWidth);tcs.addEventListener('scroll',tbp,{passive:true});
+
+ /* linhas de progresso das seções */
+ all('.tk').filter(e=>e.offsetParent).forEach(e=>reg(e,d=>set(e,'--p',entra(d,.9,.5))));
+
+ const pgb=$('pgb'),T=e=>L.find(l=>l.e===e)||{t:0,h:1};
+ /* trilho lateral */
+ const ra0=all('#rail a'),rs=ra0.map(a=>one(a.getAttribute('href')));let rt=[];
+ const trilho=()=>{let i=0;rt.forEach((t,k)=>{if(S>=t-H*.4)i=k});const n=rt[i+1]??D,f=i<rt.length-1?cl((S-(rt[i]-H*.4))/Math.max(1,n-rt[i])):0;set($('rail'),'--rp',(i+f)/(rt.length-1));ra0.forEach((a,k)=>a.classList.toggle('at',k===i))};
+
+ const medir=()=>{H=innerHeight;W=innerWidth;const n=W>980&&H>=620;if(n!==pin){pin=n;root.classList.toggle('pinned',n);all('.tx,.etapa,.etapa .m,.etapa .m>*,#ft,#ft>*,#rol li').forEach(e=>{e.style.transform=e.style.opacity=e.style.clipPath=e.style.visibility=e.style.pointerEvents=e.style.filter=''})}
+  const y=scrollY;L.forEach(a=>{const r=a.e.getBoundingClientRect(),m=/matrix\(.*, ?(-?[\d.]+)\)/.exec(a.e===tcs?'':getComputedStyle(a.e).transform);a.t=r.top+y-(m?+m[1]:0);a.h=a.e.offsetHeight;a.on=true});D=Math.max(1,root.scrollHeight-H);
+  rt=rs.map((e,i)=>i?e.getBoundingClientRect().top+y:0);if(pin)rt[1]=T($('fx')).t;tbp()};
+ const q=now=>{const y=scrollY,dt=Math.min(50,now-last||16);last=now;S=fino?S+(y-S)*(1-Math.exp(-dt/85)):y;if(Math.abs(y-S)<.4)S=y;
+  set(pgb,'--pg',cl(S/D).toFixed(4));L.forEach(a=>{const d=S-a.t,v=d>-H*1.25&&d<a.h+H*.25;if(v||a.on)a.f(d,a.h);a.on=v});trilho();
+  if(S!==y||tr.seeking)requestAnimationFrame(q);else run=false};
+ const ask=()=>{if(!run){run=true;last=performance.now()-16;requestAnimationFrame(q)}};
+ addEventListener('scroll',ask,{passive:true});const re=()=>{medir();ask()};let rw=innerWidth;
+ addEventListener('resize',()=>{if(!fino&&innerWidth===rw&&Math.abs(innerHeight-H)<130)return;rw=innerWidth;re()});
+ new ResizeObserver(re).observe(document.body);tr.addEventListener('loadeddata',ask);tr.addEventListener('seeked',ask);re();
+}else{const f=()=>$('pgb').style.setProperty('--pg',scrollY/Math.max(1,root.scrollHeight-innerHeight));addEventListener('scroll',f,{passive:true});f();all('#st li').forEach(l=>l.classList.add('hit'))}
+
+/* barra de contato no celular */
+const bar=$('bar'),ct=$('contato'),barra=()=>{const r=ct.getBoundingClientRect();bar.classList.toggle('off',scrollY<innerHeight*.7||r.top<innerHeight*.75&&r.bottom>0)};
+let bt=false;addEventListener('scroll',()=>{if(!bt){bt=true;requestAnimationFrame(()=>{bt=false;topo();barra()})}},{passive:true});topo();barra();
+
+/* formulário */
+if(!mob)$('mais').open=true;
+const ra=all('[name=int]'),val=i=>$(i).value.trim();
+const mlb=()=>{$('mlb').hidden=!ra.at(-1).checked};ra.forEach(r=>r.addEventListener('change',mlb));
+const edit=()=>{$('ok').hidden=true;$('fm').hidden=false};
+const err=(i,m)=>{$(i+'-e').textContent=m;const c=i==='int'?$('fi'):$(i);c.setAttribute('aria-invalid',!!m);if(i!=='int')c.setAttribute('aria-describedby',i+'-e')};
+all('[data-int]:not(.wa)').forEach(a=>a.addEventListener('click',()=>{const r=ra.find(x=>x.value===a.dataset.int);if(r){ra.forEach(x=>x.checked=x===r);err('int','');mlb()}if(a.dataset.obs){$('mais').open=true;$('msg').value=a.dataset.obs}edit()}));
+ra.forEach(r=>r.addEventListener('change',()=>err('int','')));for(const i of['nome','fone','eml'])$(i).addEventListener('input',()=>err(i,''));
+/* barra de progresso do formulário */
+const pro=()=>{const n=[ra.some(r=>r.checked),val('nome'),val('fone').replace(/\D/g,'').length>=10].filter(Boolean).length;$('fpb').style.setProperty('--p',n/3);$('fpt').textContent=n===3?'Tudo pronto para conferir':n===2?'Falta 1 resposta':`Faltam ${3-n} respostas`;};
+$('fm').addEventListener('input',pro);all('[data-int]').forEach(a=>a.addEventListener('click',()=>setTimeout(pro)));pro();
+$('fm').addEventListener('submit',e=>{e.preventDefault();const V='Visita à fazenda',PE='Proposta por escrito',esc=ra.filter(r=>r.checked).map(r=>r.value),gado=esc.filter(x=>x!==V&&x!==PE),lista=gado.join(', ').toLowerCase().replace(/, ([^,]*)$/,' e $1'),it=esc.join(', ');
+ err('int',it?'':'Marque ao menos uma opção.');err('nome',val('nome')?'':'Informe seu nome.');err('fone',val('fone').replace(/\D/g,'').length>=10?'':'Informe o telefone com DDD.');
+ const pe=esc.includes(PE)&&!/^\S+@\S+\.\S+$/.test(val('eml'));err('eml',pe?'Informe um e-mail válido para receber a proposta.':'');const b=!it?ra[0]:$('nome-e').textContent?$('nome'):$('fone-e').textContent?$('fone'):pe?$('eml'):null;if(b){b.focus();return}
+ const t=['Olá, equipe da Fazenda São Leopoldo Mandic.','',[gado.length&&'Tenho interesse em '+lista+'.',esc.includes(V)&&'Gostaria de agendar uma visita à fazenda.',esc.includes(PE)&&'Gostaria de receber uma proposta por escrito'+(val('eml')?' no e-mail '+val('eml'):'')+'.'].filter(Boolean).join(' '),val('qtd')&&'Quantidade: '+val('qtd'),val('cid')&&'Cidade: '+val('cid'),val('msg')&&'Observações: '+val('msg'),'','Nome: '+val('nome'),'Telefone: '+val('fone')].filter((x,i)=>x||i===1||i===6).join('\n');
+ $('tx').textContent=t;const ac=$('ac');ac.replaceChildren();
+ const add=(l,c,h)=>{const a=document.createElement(h?'a':'button');a.className='btn '+c;a.textContent=l;if(h)a.href=h;else a.type='button';ac.append(a);return a};
+ if(C.whatsapp){const w=add('Enviar pelo WhatsApp','b1','#');zap(w,t);w.target='_blank';w.rel='noopener'}
+ add('Enviar por e-mail',C.whatsapp?'b4':'b1',mail+'?subject='+encodeURIComponent('Contato pelo site: '+it)+'&body='+encodeURIComponent(t));
+ add('Ligar para '+C.telefone,'b4',tel);
+ add('Copiar mensagem','b4').onclick=()=>{const m=$('cpm');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>m.textContent='Mensagem copiada. Cole no e-mail para '+C.email+'.').catch(()=>{getSelection().selectAllChildren($('tx'));m.textContent='Texto selecionado. Copie e envie para '+C.email+'.'})};
+ $('cpm').textContent='';$('fm').hidden=true;$('ok').hidden=false;$('ok').focus({preventScroll:true});$('ok').scrollIntoView({block:'center'})});
+$('vt').onclick=()=>{edit();$('nome').focus()};
+}
+</script>
+</body></html>
